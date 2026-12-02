@@ -1,0 +1,122 @@
+{
+ "gerado_utc": "2026-12-05T21:17:44Z",
+ "agentes": [
+  {
+   "id": "x1",
+   "nome": "X-1",
+   "grupo": "experimental",
+   "estado": "solo",
+   "desde_utc": "2026-12-04T15:22:44Z",
+   "inicio_ao_vivo": "2026-12-01",
+   "posicoes": [],
+   "pendentes": 0,
+   "hoje_pct": 0.0,
+   "mes_pct": 0.12,
+   "desde_inicio_pct": 0.12,
+   "dd_max_pct": 0.16,
+   "operacoes": 14,
+   "acerto_pct": 71.4,
+   "r_total": 1.07,
+   "curva": [
+    [
+     "2026-12-01",
+     0.11
+    ],
+    [
+     "2026-12-02",
+     0.06
+    ],
+    [
+     "2026-12-03",
+     0.2
+    ],
+    [
+     "2026-12-04",
+     0.12
+    ]
+   ],
+   "ultimos_voos": [
+    {
+     "simbolo": "Cesta CHF",
+     "lado": "",
+     "decolagem_utc": "2026-12-04T15:05:40Z",
+     "pouso_utc": "2026-12-04T15:18:40Z",
+     "resultado_pct": -0.12,
+     "r": -1.0
+    },
+    {
+     "simbolo": "Cesta USD",
+     "lado": "",
+     "decolagem_utc": "2026-12-04T08:59:15Z",
+     "pouso_utc": "2026-12-04T13:20:01Z",
+     "resultado_pct": -0.04,
+     "r": -0.36
+    },
+    {
+     "simbolo": "Cesta EUR",
+     "lado": "",
+     "decolagem_utc": "2026-12-04T08:20:35Z",
+     "pouso_utc": "2026-12-04T09:59:56Z",
+     "resultado_pct": 0.04,
+     "r": 0.36
+    },
+    {
+     "simbolo": "Cesta AUD",
+     "lado": "",
+     "decolagem_utc": "2026-12-04T02:34:10Z",
+     "pouso_utc": "2026-12-04T03:00:46Z",
+     "resultado_pct": 0.04,
+     "r": 0.35
+    },
+    {
+     "simbolo": "Cesta CAD",
+     "lado": "",
+     "decolagem_utc": "2026-12-03T08:27:01Z",
+     "pouso_utc": "2026-12-03T11:43:36Z",
+     "resultado_pct": 0.05,
+     "r": 0.43
+    },
+    {
+     "simbolo": "Cesta CHF",
+     "lado": "",
+     "decolagem_utc": "2026-12-03T08:40:31Z",
+     "pouso_utc": "2026-12-03T08:49:22Z",
+     "resultado_pct": 0.04,
+     "r": 0.37
+    },
+    {
+     "simbolo": "Cesta NZD",
+     "lado": "",
+     "decolagem_utc": "2026-12-03T01:35:26Z",
+     "pouso_utc": "2026-12-03T02:24:23Z",
+     "resultado_pct": 0.04,
+     "r": 0.37
+    },
+    {
+     "simbolo": "Cesta USD",
+     "lado": "",
+     "decolagem_utc": "2026-12-02T14:59:22Z",
+     "pouso_utc": "2026-12-02T16:55:46Z",
+     "resultado_pct": -0.13,
+     "r": -1.12
+    },
+    {
+     "simbolo": "Cesta EUR",
+     "lado": "",
+     "decolagem_utc": "2026-12-02T14:57:22Z",
+     "pouso_utc": "2026-12-02T16:18:08Z",
+     "resultado_pct": 0.04,
+     "r": 0.36
+    },
+    {
+     "simbolo": "Cesta JPY",
+     "lado": "",
+     "decolagem_utc": "2026-12-02T09:00:57Z",
+     "pouso_utc": "2026-12-02T09:20:00Z",
+     "resultado_pct": 0.04,
+     "r": 0.34
+    }
+   ]
+  }
+ ]
+}
