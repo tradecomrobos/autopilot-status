@@ -1,0 +1,633 @@
+{
+ "gerado_utc": "2026-12-26T15:23:55Z",
+ "agentes": [
+  {
+   "id": "a320",
+   "nome": "A320",
+   "grupo": "frota",
+   "estado": "manutencao",
+   "desde_utc": "2026-12-21T19:37:39Z",
+   "inicio_ao_vivo": "2026-11-13",
+   "posicoes": [],
+   "pendentes": 0,
+   "hoje_pct": 0.0,
+   "mes_pct": -0.41,
+   "desde_inicio_pct": 7.58,
+   "dd_max_pct": 3.18,
+   "operacoes": 96,
+   "acerto_pct": 45.8,
+   "r_total": 18.66,
+   "curva": [
+    [
+     "2026-11-16",
+     -1.84
+    ],
+    [
+     "2026-11-17",
+     -1.23
+    ],
+    [
+     "2026-11-18",
+     -0.08
+    ],
+    [
+     "2026-11-19",
+     3.56
+    ],
+    [
+     "2026-11-20",
+     3.99
+    ],
+    [
+     "2026-11-23",
+     5.0
+    ],
+    [
+     "2026-11-24",
+     2.62
+    ],
+    [
+     "2026-11-25",
+     4.01
+    ],
+    [
+     "2026-11-26",
+     3.53
+    ],
+    [
+     "2026-11-27",
+     6.23
+    ],
+    [
+     "2026-11-30",
+     8.03
+    ],
+    [
+     "2026-12-01",
+     6.1
+    ],
+    [
+     "2026-12-02",
+     5.12
+    ],
+    [
+     "2026-12-03",
+     6.45
+    ],
+    [
+     "2026-12-04",
+     6.94
+    ],
+    [
+     "2026-12-07",
+     8.33
+    ],
+    [
+     "2026-12-08",
+     7.09
+    ],
+    [
+     "2026-12-09",
+     8.2
+    ],
+    [
+     "2026-12-10",
+     7.53
+    ],
+    [
+     "2026-12-11",
+     6.35
+    ],
+    [
+     "2026-12-14",
+     8.22
+    ],
+    [
+     "2026-12-15",
+     6.96
+    ],
+    [
+     "2026-12-16",
+     9.48
+    ],
+    [
+     "2026-12-17",
+     7.54
+    ],
+    [
+     "2026-12-18",
+     8.33
+    ],
+    [
+     "2026-12-21",
+     7.58
+    ]
+   ],
+   "inicio_operacao": "2026-11-13T22:34:00Z",
+   "meses": [
+    {
+     "mes": "2026-11",
+     "pct": 8.03,
+     "operacoes": 43,
+     "teve_deposito_ou_saque": null
+    },
+    {
+     "mes": "2026-12",
+     "pct": -0.41,
+     "operacoes": 53,
+     "teve_deposito_ou_saque": null
+    }
+   ],
+   "serie_diaria": [
+    {
+     "dia": "2026-11-16",
+     "pct_dia": -1.84,
+     "pct_acumulado": -1.84
+    },
+    {
+     "dia": "2026-11-17",
+     "pct_dia": 0.62,
+     "pct_acumulado": -1.23
+    },
+    {
+     "dia": "2026-11-18",
+     "pct_dia": 1.16,
+     "pct_acumulado": -0.08
+    },
+    {
+     "dia": "2026-11-19",
+     "pct_dia": 3.65,
+     "pct_acumulado": 3.56
+    },
+    {
+     "dia": "2026-11-20",
+     "pct_dia": 0.42,
+     "pct_acumulado": 3.99
+    },
+    {
+     "dia": "2026-11-23",
+     "pct_dia": 0.97,
+     "pct_acumulado": 5.0
+    },
+    {
+     "dia": "2026-11-24",
+     "pct_dia": -2.26,
+     "pct_acumulado": 2.62
+    },
+    {
+     "dia": "2026-11-25",
+     "pct_dia": 1.35,
+     "pct_acumulado": 4.01
+    },
+    {
+     "dia": "2026-11-26",
+     "pct_dia": -0.46,
+     "pct_acumulado": 3.53
+    },
+    {
+     "dia": "2026-11-27",
+     "pct_dia": 2.61,
+     "pct_acumulado": 6.23
+    },
+    {
+     "dia": "2026-11-30",
+     "pct_dia": 1.69,
+     "pct_acumulado": 8.03
+    },
+    {
+     "dia": "2026-12-01",
+     "pct_dia": -1.78,
+     "pct_acumulado": 6.1
+    },
+    {
+     "dia": "2026-12-02",
+     "pct_dia": -0.92,
+     "pct_acumulado": 5.12
+    },
+    {
+     "dia": "2026-12-03",
+     "pct_dia": 1.27,
+     "pct_acumulado": 6.45
+    },
+    {
+     "dia": "2026-12-04",
+     "pct_dia": 0.46,
+     "pct_acumulado": 6.94
+    },
+    {
+     "dia": "2026-12-07",
+     "pct_dia": 1.29,
+     "pct_acumulado": 8.33
+    },
+    {
+     "dia": "2026-12-08",
+     "pct_dia": -1.14,
+     "pct_acumulado": 7.09
+    },
+    {
+     "dia": "2026-12-09",
+     "pct_dia": 1.03,
+     "pct_acumulado": 8.2
+    },
+    {
+     "dia": "2026-12-10",
+     "pct_dia": -0.62,
+     "pct_acumulado": 7.53
+    },
+    {
+     "dia": "2026-12-11",
+     "pct_dia": -1.1,
+     "pct_acumulado": 6.35
+    },
+    {
+     "dia": "2026-12-14",
+     "pct_dia": 1.76,
+     "pct_acumulado": 8.22
+    },
+    {
+     "dia": "2026-12-15",
+     "pct_dia": -1.17,
+     "pct_acumulado": 6.96
+    },
+    {
+     "dia": "2026-12-16",
+     "pct_dia": 2.36,
+     "pct_acumulado": 9.48
+    },
+    {
+     "dia": "2026-12-17",
+     "pct_dia": -1.78,
+     "pct_acumulado": 7.54
+    },
+    {
+     "dia": "2026-12-18",
+     "pct_dia": 0.74,
+     "pct_acumulado": 8.33
+    },
+    {
+     "dia": "2026-12-21",
+     "pct_dia": -0.69,
+     "pct_acumulado": 7.58
+    }
+   ],
+   "confianca": {
+    "operacoes": 96,
+    "com_ganho": 44,
+    "pior_dia": {
+     "pct": -2.26,
+     "dia": "2026-11-24"
+    },
+    "pior_semana": {
+     "pct": -0.69,
+     "de": "2026-12-21",
+     "ate": "2026-12-25"
+    },
+    "maior_queda": {
+     "pct": 3.18,
+     "de": "2026-11-30",
+     "ate": "2026-12-03"
+    },
+    "so_fechadas": true
+   },
+   "ultimos_voos": [
+    {
+     "simbolo": "XAUUSD",
+     "lado": "compra",
+     "decolagem_utc": "2026-12-21T00:00:15Z",
+     "pouso_utc": "2026-12-21T02:26:12Z",
+     "resultado_pct": -0.69,
+     "r": -1.03
+    },
+    {
+     "simbolo": "XAUUSD",
+     "lado": "venda",
+     "decolagem_utc": "2026-12-18T08:00:15Z",
+     "pouso_utc": "2026-12-18T18:00:52Z",
+     "resultado_pct": 0.15,
+     "r": 0.61
+    },
+    {
+     "simbolo": "XAUUSD",
+     "lado": "venda",
+     "decolagem_utc": "2026-12-18T00:00:20Z",
+     "pouso_utc": "2026-12-18T17:45:37Z",
+     "resultado_pct": 0.56,
+     "r": 0.76
+    },
+    {
+     "simbolo": "XAUUSD",
+     "lado": "venda",
+     "decolagem_utc": "2026-12-18T10:00:33Z",
+     "pouso_utc": "2026-12-18T13:40:45Z",
+     "resultado_pct": 0.17,
+     "r": 0.38
+    },
+    {
+     "simbolo": "XAUUSD",
+     "lado": "venda",
+     "decolagem_utc": "2026-12-18T11:15:13Z",
+     "pouso_utc": "2026-12-18T12:15:36Z",
+     "resultado_pct": -0.14,
+     "r": -0.31
+    },
+    {
+     "simbolo": "XAUUSD",
+     "lado": "venda",
+     "decolagem_utc": "2026-12-17T17:15:17Z",
+     "pouso_utc": "2026-12-17T17:45:34Z",
+     "resultado_pct": -0.24,
+     "r": -0.28
+    },
+    {
+     "simbolo": "XAUUSD",
+     "lado": "venda",
+     "decolagem_utc": "2026-12-17T14:15:17Z",
+     "pouso_utc": "2026-12-17T16:45:39Z",
+     "resultado_pct": -0.12,
+     "r": -0.13
+    },
+    {
+     "simbolo": "XAUUSD",
+     "lado": "compra",
+     "decolagem_utc": "2026-12-17T08:00:24Z",
+     "pouso_utc": "2026-12-17T14:07:23Z",
+     "resultado_pct": -0.31,
+     "r": -0.98
+    },
+    {
+     "simbolo": "XAUUSD",
+     "lado": "compra",
+     "decolagem_utc": "2026-12-17T00:00:29Z",
+     "pouso_utc": "2026-12-17T14:07:23Z",
+     "resultado_pct": -0.65,
+     "r": -1.0
+    },
+    {
+     "simbolo": "XAUUSD",
+     "lado": "venda",
+     "decolagem_utc": "2026-12-17T08:15:12Z",
+     "pouso_utc": "2026-12-17T13:00:33Z",
+     "resultado_pct": -0.47,
+     "r": -0.63
+    }
+   ]
+  },
+  {
+   "id": "a380",
+   "nome": "A380",
+   "grupo": "frota",
+   "estado": "manutencao",
+   "desde_utc": "2026-12-18T20:43:55Z",
+   "inicio_ao_vivo": "2026-11-30",
+   "posicoes": [],
+   "pendentes": 0,
+   "hoje_pct": 0.0,
+   "mes_pct": 9.75,
+   "desde_inicio_pct": 9.75,
+   "dd_max_pct": 7.18,
+   "operacoes": 36,
+   "acerto_pct": 44.4,
+   "r_total": 6.24,
+   "curva": [
+    [
+     "2026-12-01",
+     0.16
+    ],
+    [
+     "2026-12-02",
+     -1.34
+    ],
+    [
+     "2026-12-03",
+     -2.84
+    ],
+    [
+     "2026-12-04",
+     -6.0
+    ],
+    [
+     "2026-12-07",
+     -6.29
+    ],
+    [
+     "2026-12-08",
+     -6.33
+    ],
+    [
+     "2026-12-09",
+     -5.6
+    ],
+    [
+     "2026-12-10",
+     -4.38
+    ],
+    [
+     "2026-12-11",
+     -2.34
+    ],
+    [
+     "2026-12-14",
+     -2.15
+    ],
+    [
+     "2026-12-15",
+     -3.09
+    ],
+    [
+     "2026-12-16",
+     -1.57
+    ],
+    [
+     "2026-12-17",
+     8.3
+    ],
+    [
+     "2026-12-18",
+     9.75
+    ]
+   ],
+   "inicio_operacao": "2026-11-30T22:15:00Z",
+   "meses": [
+    {
+     "mes": "2026-12",
+     "pct": 9.75,
+     "operacoes": 36,
+     "teve_deposito_ou_saque": null
+    }
+   ],
+   "serie_diaria": [
+    {
+     "dia": "2026-12-01",
+     "pct_dia": 0.16,
+     "pct_acumulado": 0.16
+    },
+    {
+     "dia": "2026-12-02",
+     "pct_dia": -1.5,
+     "pct_acumulado": -1.34
+    },
+    {
+     "dia": "2026-12-03",
+     "pct_dia": -1.52,
+     "pct_acumulado": -2.84
+    },
+    {
+     "dia": "2026-12-04",
+     "pct_dia": -3.25,
+     "pct_acumulado": -6.0
+    },
+    {
+     "dia": "2026-12-07",
+     "pct_dia": -0.3,
+     "pct_acumulado": -6.29
+    },
+    {
+     "dia": "2026-12-08",
+     "pct_dia": -0.04,
+     "pct_acumulado": -6.33
+    },
+    {
+     "dia": "2026-12-09",
+     "pct_dia": 0.78,
+     "pct_acumulado": -5.6
+    },
+    {
+     "dia": "2026-12-10",
+     "pct_dia": 1.3,
+     "pct_acumulado": -4.38
+    },
+    {
+     "dia": "2026-12-11",
+     "pct_dia": 2.13,
+     "pct_acumulado": -2.34
+    },
+    {
+     "dia": "2026-12-14",
+     "pct_dia": 0.2,
+     "pct_acumulado": -2.15
+    },
+    {
+     "dia": "2026-12-15",
+     "pct_dia": -0.96,
+     "pct_acumulado": -3.09
+    },
+    {
+     "dia": "2026-12-16",
+     "pct_dia": 1.57,
+     "pct_acumulado": -1.57
+    },
+    {
+     "dia": "2026-12-17",
+     "pct_dia": 10.03,
+     "pct_acumulado": 8.3
+    },
+    {
+     "dia": "2026-12-18",
+     "pct_dia": 1.33,
+     "pct_acumulado": 9.75
+    }
+   ],
+   "confianca": {
+    "operacoes": 36,
+    "com_ganho": 16,
+    "pior_dia": {
+     "pct": -3.25,
+     "dia": "2026-12-04"
+    },
+    "pior_semana": {
+     "pct": -6.0,
+     "de": "2026-11-30",
+     "ate": "2026-12-04"
+    },
+    "maior_queda": {
+     "pct": 7.18,
+     "de": "2026-12-01",
+     "ate": "2026-12-09"
+    },
+    "so_fechadas": true
+   },
+   "ultimos_voos": [
+    {
+     "simbolo": "EURUSD",
+     "lado": "venda",
+     "decolagem_utc": "2026-12-18T11:00:11Z",
+     "pouso_utc": "2026-12-18T20:00:01Z",
+     "resultado_pct": 1.96,
+     "r": 0.98
+    },
+    {
+     "simbolo": "EURJPY",
+     "lado": "venda",
+     "decolagem_utc": "2026-12-18T00:56:11Z",
+     "pouso_utc": "2026-12-18T03:00:01Z",
+     "resultado_pct": -0.3,
+     "r": -0.15
+    },
+    {
+     "simbolo": "EURJPY",
+     "lado": "compra",
+     "decolagem_utc": "2026-12-17T18:00:08Z",
+     "pouso_utc": "2026-12-18T00:55:01Z",
+     "resultado_pct": -0.32,
+     "r": -0.16
+    },
+    {
+     "simbolo": "USDCHF",
+     "lado": "venda",
+     "decolagem_utc": "2026-12-17T08:45:47Z",
+     "pouso_utc": "2026-12-17T20:30:01Z",
+     "resultado_pct": 3.19,
+     "r": 1.69
+    },
+    {
+     "simbolo": "USDJPY",
+     "lado": "venda",
+     "decolagem_utc": "2026-12-17T12:51:31Z",
+     "pouso_utc": "2026-12-17T14:30:42Z",
+     "resultado_pct": -0.25,
+     "r": -0.17
+    },
+    {
+     "simbolo": "USDJPY",
+     "lado": "venda",
+     "decolagem_utc": "2026-12-17T12:21:46Z",
+     "pouso_utc": "2026-12-17T12:52:44Z",
+     "resultado_pct": 3.39,
+     "r": 1.94
+    },
+    {
+     "simbolo": "USDJPY",
+     "lado": "venda",
+     "decolagem_utc": "2026-12-17T11:00:10Z",
+     "pouso_utc": "2026-12-17T12:51:00Z",
+     "resultado_pct": 3.05,
+     "r": 2.03
+    },
+    {
+     "simbolo": "USDJPY",
+     "lado": "venda",
+     "decolagem_utc": "2026-12-16T20:00:10Z",
+     "pouso_utc": "2026-12-17T00:09:48Z",
+     "resultado_pct": 0.32,
+     "r": 0.43
+    },
+    {
+     "simbolo": "EURUSD",
+     "lado": "venda",
+     "decolagem_utc": "2026-12-16T05:00:09Z",
+     "pouso_utc": "2026-12-16T20:30:01Z",
+     "resultado_pct": 2.9,
+     "r": 1.92
+    },
+    {
+     "simbolo": "USDCHF",
+     "lado": "compra",
+     "decolagem_utc": "2026-12-16T14:45:43Z",
+     "pouso_utc": "2026-12-16T17:33:02Z",
+     "resultado_pct": 0.77,
+     "r": 1.53
+    }
+   ]
+  }
+ ]
+}
