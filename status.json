@@ -1,0 +1,138 @@
+{
+ "gerado_utc": "2026-12-12T18:42:44Z",
+ "agentes": [
+  {
+   "id": "x1",
+   "nome": "X-1",
+   "grupo": "experimental",
+   "estado": "solo",
+   "desde_utc": "2026-12-11T15:32:45Z",
+   "inicio_ao_vivo": "2026-12-01",
+   "posicoes": [],
+   "pendentes": 0,
+   "hoje_pct": 0.0,
+   "mes_pct": -0.33,
+   "desde_inicio_pct": -0.33,
+   "dd_max_pct": 0.61,
+   "operacoes": 27,
+   "acerto_pct": 55.6,
+   "r_total": -2.84,
+   "curva": [
+    [
+     "2026-12-01",
+     0.11
+    ],
+    [
+     "2026-12-02",
+     0.06
+    ],
+    [
+     "2026-12-03",
+     0.2
+    ],
+    [
+     "2026-12-04",
+     0.12
+    ],
+    [
+     "2026-12-08",
+     -0.07
+    ],
+    [
+     "2026-12-09",
+     -0.04
+    ],
+    [
+     "2026-12-10",
+     0.14
+    ],
+    [
+     "2026-12-11",
+     -0.33
+    ]
+   ],
+   "ultimos_voos": [
+    {
+     "simbolo": "Cesta JPY",
+     "lado": "",
+     "decolagem_utc": "2026-12-11T14:49:30Z",
+     "pouso_utc": "2026-12-11T15:32:13Z",
+     "resultado_pct": -0.12,
+     "r": -1.0
+    },
+    {
+     "simbolo": "Cesta AUD",
+     "lado": "",
+     "decolagem_utc": "2026-12-11T15:01:15Z",
+     "pouso_utc": "2026-12-11T15:22:03Z",
+     "resultado_pct": -0.12,
+     "r": -1.01
+    },
+    {
+     "simbolo": "Cesta GBP",
+     "lado": "",
+     "decolagem_utc": "2026-12-11T09:49:30Z",
+     "pouso_utc": "2026-12-11T10:17:04Z",
+     "resultado_pct": -0.12,
+     "r": -1.01
+    },
+    {
+     "simbolo": "Cesta CHF",
+     "lado": "",
+     "decolagem_utc": "2026-12-11T02:06:40Z",
+     "pouso_utc": "2026-12-11T03:03:01Z",
+     "resultado_pct": -0.12,
+     "r": -1.01
+    },
+    {
+     "simbolo": "Cesta AUD",
+     "lado": "",
+     "decolagem_utc": "2026-12-10T15:03:15Z",
+     "pouso_utc": "2026-12-10T16:35:06Z",
+     "resultado_pct": 0.1,
+     "r": 0.91
+    },
+    {
+     "simbolo": "Cesta NZD",
+     "lado": "",
+     "decolagem_utc": "2026-12-10T01:39:05Z",
+     "pouso_utc": "2026-12-10T05:39:41Z",
+     "resultado_pct": -0.01,
+     "r": -0.06
+    },
+    {
+     "simbolo": "Cesta CHF",
+     "lado": "",
+     "decolagem_utc": "2026-12-10T01:41:30Z",
+     "pouso_utc": "2026-12-10T01:48:10Z",
+     "resultado_pct": 0.04,
+     "r": 0.38
+    },
+    {
+     "simbolo": "Cesta AUD",
+     "lado": "",
+     "decolagem_utc": "2026-12-10T01:15:35Z",
+     "pouso_utc": "2026-12-10T01:40:36Z",
+     "resultado_pct": 0.04,
+     "r": 0.34
+    },
+    {
+     "simbolo": "Cesta NZD",
+     "lado": "",
+     "decolagem_utc": "2026-12-09T13:48:59Z",
+     "pouso_utc": "2026-12-09T14:35:05Z",
+     "resultado_pct": -0.01,
+     "r": -0.13
+    },
+    {
+     "simbolo": "Cesta NZD",
+     "lado": "",
+     "decolagem_utc": "2026-12-08T14:29:35Z",
+     "pouso_utc": "2026-12-09T00:25:09Z",
+     "resultado_pct": 0.04,
+     "r": 0.32
+    }
+   ]
+  }
+ ]
+}
